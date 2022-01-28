@@ -1,3 +1,3 @@
 Welcome to the fhir-works-on-aws-deployment wiki!
 
-[Linked page]()
+[Linked page](Another-page)
