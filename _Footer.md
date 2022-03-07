@@ -1,0 +1,1 @@
+* [AWS Solution Implementation](https://aws.amazon.com/solutions/implementations/fhir-works-on-aws/)
